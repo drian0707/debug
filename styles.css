@@ -1,0 +1,271 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* navbar styling */
+
+.navbar{
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links{
+    display: flex;
+    justify-content: center;
+    gap: 1.3rem;
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+    transition: 0.5s linear;
+}
+
+a:hover{
+    color: orange;
+}
+
+.logo{
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 20px;
+}
+/* hero section styling */
+
+body{
+    min-height: 100vh;
+    animation: gradientMove 8s ease infinite;
+    background-size: 600% 600%;
+    background: linear-gradient(135deg, #3a184e, #3d8892, #3182b1);
+}
+
+.typing-text {
+    font-size: 28px;
+    margin: 10px;
+    font-weight: 600px;
+}
+
+.typing-text::before{
+    content: "Front-End Developer";
+    animation: words 15s infinite;
+}
+
+@keyframes words {
+    0%, 20% {
+        content: "Front-End Developer";
+    }
+
+    21%, 40% {
+        content: "Youtuber";
+    }
+
+    41%, 60% {
+        content: "Freelancer";
+    }
+
+    61%, 80% {
+        content: "Editor";
+    }
+    
+    81%, 100%{
+        content: "Web Designer";
+    }
+
+}
+
+@keyframes gradientMove {
+    0%{background-position: 0% 50%;}
+
+    50% {background-position: 100% 50%;}
+
+    100% {background-position: 0% 50%;}
+}
+
+span{
+    color: red;
+}
+
+.container {
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    flex-direction: column; 
+    padding: 40px;
+}
+
+.identity img{
+    width: 30px;
+    height: 300px;
+}
+
+.identity {
+    box-shadow: 0 0 10px white;
+    margin-bottom: 20px ;
+    border: solid white 2px;
+    border-radius: 50%;
+}
+
+.btn{
+    font-weight: bold;
+    cursor: pointer;
+    border: solid white 2px;
+    padding: 20px;
+    width: 150px;
+    border-radius: 10px;
+    margin-right: 20px;
+    box-shadow: 0 0 10px white;
+    transition: .5s;
+}
+
+.btn-4{
+    font-weight: bold;
+    cursor: pointer;
+    color: white;
+    border: solid white 2px;
+    background: none;
+    padding: 20px;
+    width: 150px;
+    border-radius: 10px;
+    transition: .5s;
+}
+
+.btn:hover{
+    background: transparent;
+    color: white;
+    box-shadow: none;
+}
+
+.btn-4:hover{
+    background-color: white;
+    color: black;
+    box-shadow: 0 0 10px white;
+}
+
+.social-links{
+    margin: 10px;
+}
+
+i{
+    border: solid white;
+    border-radius: 50%;
+    color: white;
+    cursor: pointer;
+    margin: 5px;
+    position: relative;
+    right: 100px;
+    transition: .5s;
+}
+
+i:hover{
+    box-shadow: 0 0 10px white;
+}
+
+/* my project styling */
+
+.item img{
+    width: 250px;
+    height: 250px;
+    border: solid white 2px;
+    border-radius: 50%;
+}
+
+.my-project{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    flex-direction: column;
+}
+
+.items-section{
+    display: flex;
+    flex-direction: row;
+    border: solid 2px black;
+    border-radius: 10px;
+    padding: 50px;
+    background: linear-gradient(135deg, #3a184e, #3d8892, #3182b1);
+    box-shadow: 0 0 10px black;
+}
+
+.item{
+    margin: 10px;
+    border: solid 2px black;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 0 10px black;
+}
+
+/* my skills styling */
+
+.my-skills img{
+    width: 250px;
+    height: 250px;
+}
+
+/* progress bar styling */
+
+.progress-container-html {
+    width: 20%;
+    background-color: #000000;
+    border-radius: 10px;
+    height: 25px;
+    overflow: hidden;
+}
+
+.progress-bar-html {
+    height: 100%;
+    background-color: #eee;
+    width: 100%;
+    color: black;
+    text-align: center;
+    line-height: 25px;
+    font-size: 12px;
+}
+
+.progress-container-css {
+    width: 20%;
+    background-color: #000000;
+    border-radius: 10px;
+    height: 25px;
+    overflow: hidden;
+}
+
+.progress-bar-css {
+    height: 100%;
+    background-color: #eee;
+    width: 80%;
+    color: black;
+    text-align: center;
+    line-height: 25px;
+    font-size: 12px;
+}
+
+.progress-container-javascript {
+    width: 20%;
+    background-color: #000000;;
+    height: 25px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.progress-bar-javascript {
+    height: 100%;
+    background-color: #eee;
+    width: 20%;
+    color: black;
+    text-align: center;
+    line-height: 25px;
+    font-size: 12px;
+}
